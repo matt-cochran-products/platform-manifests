@@ -1,0 +1,12 @@
+{
+ "ciphertext": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSAxODBYNDJTbW81MWIraGkx\nTGF3cFpMY1lyT3BreUhkSFo0a3JuR2VzcUhRCjg1WVRJUm9CekgzNFY5bnFsMllx\na3VkaFhlMVhTV3haZVVJUnFMVnRTZjAKLS0tIHJpSFhjbFdBLzlZWmNiMDRSbGdu\neWJtTVBCTVpJblYzRkdURzJNdmpoMzQKhsqybL5Wk5kDwhfDycbn7JFeRIC6A1xA\nFyVFvRe7Kfg1t4KWrAbh3/vQvVuqHb77W9q4FkKAvrMKzO3FDlxUxqY9mD3IdKME\nKbcVA3p2gy5i27FLAXo6h1J/50tlmCoPX9xTe+P0hN7dMFCTEqZXzMBw/RBFij1r\ny31pSgoPcOU/+A3FXo6IyfeMyhscJTc5iO0iy+zcltO5sUY6LRapmjPZG2sAw5VH\npazriYQMgA7o6W9MTDC3NmpHBQXYKQE+3kRyph3TPyZ7A/XpMaaqELuTexX7SaGF\nJELO0UHBgtJEkgj2xqBMEjviV/QKVjuY+m5/lDm3KAAYoKZkvBJdbg2+TocErnwp\nojjiHpYTkdYY040w+tc3HaP01ro9a2o0+68QMa0L4bvj9YtQ1CPDPmRw4wW7I+29\n5dEafeGzoB0G0mkj1PyK7OEDL1IHioIDSZGgSFr/2GLRzXgq1yd24M1hT0QBaBvS\nLetsP6cBd3Tv8nyvwSX8f5Yfz3C6ESbayYiAL22EhBQLsjjsxhI5pTP7CrrBBkAP\nECr7+5URl88Vs8c0GbkX0jJNmL03Gsh21AhuAnMFOLATUORu/mVWlEgexOk3uh1v\nH+gM/gWaCA9M0MnFKFjaDjzGq3guJS6pU7PdWhgEASt+Zw/1YtUgpeOlV9AvCYBD\n672CIk0BY0yxIuU1PJmvzODqzSDXURZnRPRHcUdWtJ3nUPX7E0B9LqT0Rec3DKtH\njCWj7Cn67jvcSDjUfLITxT79/Rgp2Eur0lLla0ky6714PrFqx2M3/avVz1Pkapr4\nmzrd0xHxf1E=\n-----END AGE ENCRYPTED FILE-----\n",
+ "contract_digest": "sha256:2bfb2c019c91ce2c2ba8eba642097801fb8479eee77543ec1bcafc03231b3aa5",
+ "created_at": "2026-12-01T14:31:41Z",
+ "env": "prod-graxon",
+ "product": "graxon",
+ "recipients": [
+  "age1wp6q3a6fe2yxkjsuclu6j5z4767zyx7r65w6esepg3yhnu2eq9dqgna009"
+ ],
+ "revision": 1796135501,
+ "schema": "opv-sealed/v1"
+}
